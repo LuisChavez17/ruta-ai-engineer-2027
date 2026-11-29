@@ -1,3 +1,8 @@
+#Por qué def + return es tan importante para la IA:
+# cada "herramienta" (tool) que le des a un agente de inteligencia artificial 
+# (por ejemplo, una función para consultar una base de datos o calcular un precio)
+#  será exactamente una función en Python con def que recibe parámetros y devuelve un resultado con return.
+
 def computepay(h, r):
     if h <= 40:
         pay = h * r
