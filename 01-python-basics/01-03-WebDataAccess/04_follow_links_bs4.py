@@ -12,12 +12,12 @@ url = input('Enter URL: ')
 count = int(input('Enter count: '))
 position = int(input('Enter position: '))
 
-print("Retrieving:", url)
+print("Retrieving:", url) # Imprimir la URL inicial
 
 # 3. Repetir el salto 'count' veces
 for i in range(count):
-    html = urllib.request.urlopen(url, context=ctx).read()
-    soup = BeautifulSoup(html, 'html.parser')
+    html = urllib.request.urlopen(url, context=ctx).read() # Leer el contenido HTML de la URL actual
+    soup = BeautifulSoup(html, 'html.parser') # Crear un objeto BeautifulSoup para analizar el HTML
     
     # Obtener todas las etiquetas de enlace <a>
     tags = soup('a')
