@@ -1,6 +1,6 @@
-import urllib.request
-import xml.etree.ElementTree as ET
-import ssl
+import urllib.request # this module allows you to open URLs urllib.request.urlopen() function is used to open the URL and read the data from it.
+import xml.etree.ElementTree as ET  # this module allows you to parse and navigate XML data. The ET.fromstring() function is used to convert the downloaded data into an XML tree structure that can be easily navigated and queried.
+import ssl # this module provides access to Transport Layer Security (TLS) and Secure Sockets Layer (SSL) protocols. It is used to create a secure context for making HTTPS requests, allowing the program to ignore SSL certificate errors when accessing certain URLs.
 
 # 1. Ignorar errores de certificados SSL
 ctx = ssl.create_default_context()
@@ -14,11 +14,11 @@ if len(url) < 1:
 
 print('Retrieving', url)
 uh = urllib.request.urlopen(url, context=ctx)
-data = uh.read()
+data = uh.read() # read() function reads the entire content of the URL and returns it as a bytes object. This data is then stored in the variable 'data'.
 print('Retrieved', len(data), 'characters')
 
 # 3. Convertir los datos descargados en un árbol XML navegable
-tree = ET.fromstring(data)
+tree = ET.fromstring(data) # The ET.fromstring() function takes the downloaded data (which is in bytes format) and converts it into an XML tree structure. This allows for easy navigation and querying of the XML data using various methods provided by the ElementTree module.
 
 # 4. Usar XPath './/count' para encontrar TODAS las etiquetas <count> en el árbol
 counts = tree.findall('.//count')
