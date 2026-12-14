@@ -30,3 +30,5 @@ for item in comentarios:
 
 print('Count:', len(comentarios))
 print('Sum:', total)
+
+#https://py4e-data.dr-chuck.net/comments_2500338.json
