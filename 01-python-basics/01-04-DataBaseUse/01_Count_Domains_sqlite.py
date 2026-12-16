@@ -26,7 +26,7 @@ for line in fh:
     
     # Buscamos si esa organización ya está registrada en la tabla
     cur.execute('SELECT count FROM Counts WHERE org = ? ', (org,))
-    row = cur.fetchone()
+    row = cur.fetchone() # Obtenemos la primera fila del resultado de la consulta
     
     if row is None:
         cur.execute('''INSERT INTO Counts (org, count)
