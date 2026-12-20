@@ -2,7 +2,7 @@ import sqlite3
 
 # 1. Conexión a la base de datos SQLite (si no existe, se crea automáticamente)
 conn = sqlite3.connect('trackdb.sqlite')
-cur = conn.cursor()
+cur = conn.cursor() # creamos un cursor para ejecutar comandos SQL
 
 # 2. Limpieza y creación de las 4 tablas normalizadas (en inglés)
 # Borramos las tablas previas si existen para evitar duplicados al probar varias veces
