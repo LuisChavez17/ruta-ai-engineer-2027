@@ -61,3 +61,6 @@ for entry in json_data:
         ( user_id, course_id, role ) )
 
     conn.commit()
+
+    # recursos
+    # https://www.py4e.com/code3/roster/roster.py?_LTI_TSUGI=ec78cc25a719b0bb11d1e90fd133ee75
