@@ -23,7 +23,7 @@ CREATE TABLE Course (
 CREATE TABLE Member (
     user_id     INTEGER,
     course_id   INTEGER,
-    role        INTEGER,
+    role        INTEGER, # added role column to indicate if the user is a student or instructor 0 for student, 1 for instructor
     PRIMARY KEY (user_id, course_id)
 )
 ''')
@@ -42,7 +42,7 @@ for entry in json_data:
 
     name = entry[0]
     title = entry[1]
-    role = entry[2]
+    role = entry[2] # recover the role from the JSON data 0 for student, 1 for instructor
 
     print((name, title, role))
 
